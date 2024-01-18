@@ -12,3 +12,7 @@
 1. At that page (APP), a user can input their name
 1. User receives a welcome message
 1. User feels warm & fuzzy 
+
+## Narrative 
+
+- refer to [old alfa](https://gist.github.com/barrycumbie/0d4e710d760061cff03a5b6e7139c0a4)
